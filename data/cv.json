@@ -1,0 +1,92 @@
+{
+    "first_name": "Sander",
+    "last_name": "Tars",
+    "age": 25,
+    "email": "sander.ts@gmail.com",
+    "phone": "+372 58060303",
+    "driving_license": "B-kategooria juhiluba",
+    "location": "Eesti",
+    "description": [
+        "Olen tugeva tehnilise taustaga projekteerija, kellel on laialdane kogemus CAD-tarkvaraga ning erialaste jooniste ja dokumentatsiooni koostamisega. Senine töökogemus on andnud oskuse süsteemselt läheneda tehniliste probleemide lahendamisele ning hea arusaama tehniliste süsteemide ülesehitusest ja toimimisest.",
+        "Soovin rakendada oma teadmisi ja praktilist kogemust keskkonnas, mis keskendub süsteemide testimisele, rikete tuvastamisele ning praktiliste väljakutsete lahendamisele."
+    ],
+    "education": [
+        {
+            "school": "Tallinna Tehnikakõrgkool",
+            "field": "Autotehnika (bakalaureus, sessioonõpe)",
+            "period": "09.2024 – 01.2028 (3,5a)"
+        },
+        {
+            "school": "Eesti Maaülikool",
+            "field": "Vesiehitus ja veekaitse (integreeritud bakalaureuse- ja magistriõpe)",
+            "period": "09.2020 – 08.2024"
+        },
+        {
+            "school": "Pärnu Ühisgümnaasium",
+            "field": "Keskharidus",
+            "period": "2017 – 2020"
+        }
+    ],
+    "experience": [
+        {
+            "position": "Projekteerija",
+            "company": "Kodumaja Projekteerimise OÜ",
+            "period": "06.2024 – k.a",
+            "tasks": [
+                "Tehniliste lahenduste väljatöötamine ja 3D-modelleerimine (Revit / AutoCAD / MagiCAD).",
+                "Tehniliste jooniste ja projektidokumentatsiooni koostamine.",
+                "Tehnilise info koordineerimine erinevate osapoolte vahel.",
+                "Projekteerimislahenduste kontrollimine ning võimalike vigade ennetamine varajases etapis."
+            ]
+        },
+        {
+            "position": "Autotehnika praktika",
+            "company": "Fullcar OÜ",
+            "period": "06.2026 – 07.2026",
+            "tasks": [
+                "Sõidukite hooldus- ja remonttööd.",
+                "Sõidukite diagnostika ja tehniliste probleemide lahendamine.",
+                "Varuosade sobivuse kontrollimine ja tellimine."
+            ]
+        },
+        {
+            "position": "Veevarustus- ja kanalisatsioonitehnik/-projekteerija",
+            "company": "HB Projektbüroo OÜ",
+            "period": "01.2023 – 11.2023",
+            "tasks": [
+                "Projektide koostamine eskiisist tööjoonisteni.",
+                "Projektdokumentatsiooni koostamine (Word, Excel).",
+                "Tehnilise info koordineerimine erinevate osapoolte vahel.",
+                "Suhtlus tarnijate ja klientidega."
+            ]
+        }
+    ],
+    "skills": [
+        {
+            "title": "Inseneritarkvara",
+            "items": "Autodesk Inventor, AutoCAD, MagiCAD, Revit, KISSsoft"
+        },
+        {
+            "title": "IT ja programmeerimine",
+            "items": "Java (baasteadmised), MS Office"
+        },
+        {
+            "title": "Muud tehnilised oskused",
+            "items": "Tehniliste jooniste lugemine ja koostamine, tehnilise dokumentatsiooni koostamine, tehniliste lahenduste analüüsimine"
+        }
+    ],
+    "languages": [
+        {
+            "language": "Eesti keel",
+            "level": "emakeel"
+        },
+        {
+            "language": "Inglise keel",
+            "level": "väga hea kõnes ja kirjas"
+        },
+        {
+            "language": "Vene keel",
+            "level": "A2"
+        }
+    ]
+}
